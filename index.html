@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6bd63">
+    <title>Market Mix — Endless Match 3</title>
+    <link rel="stylesheet" href="styles.css?v=2">
+    <script src="app.js?v=4" defer></script>
+  </head>
+  <body>
+    <main class="game">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Market Mix home">
+          <span class="brand-mark" aria-hidden="true">✦</span>
+          <span>market<span class="brand-accent">mix</span></span>
+        </a>
+        <div class="top-actions">
+          <div class="level-pill"><span aria-hidden="true">♾️</span> ENDLESS MARKET</div>
+        </div>
+      </header>
+
+      <section class="intro" aria-labelledby="game-title">
+        <p class="eyebrow">SWAP • MATCH • POP</p>
+        <h1 id="game-title">Market <span>Match!</span></h1>
+        <p class="subtitle">Swap neighbors, blast matches &amp; keep your 5-second streak alive!</p>
+      </section>
+
+      <section class="game-panel" aria-label="Match three game">
+        <div class="game-stats">
+          <div class="stat">
+            <span class="stat-icon" aria-hidden="true">🔥</span>
+            <span><strong id="multiplier-count">×1</strong><small>multiplier</small></span>
+          </div>
+          <div class="streak-wrap">
+            <div class="progress-label"><span>5-SECOND STREAK</span><span id="streak-timer">READY</span></div>
+            <div class="progress-track" role="progressbar" aria-label="Time remaining in streak" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+              <span class="progress-fill" id="streak-fill"></span>
+            </div>
+          </div>
+          <div class="stat score-stat">
+            <span class="stat-icon" aria-hidden="true">🏆</span>
+            <span><strong id="score-count">0</strong><small>best <span id="best-count">0</span></small></span>
+          </div>
+        </div>
+
+        <div class="shelf-scene">
+          <div class="shelf-sign"><span class="sign-star" aria-hidden="true">✦</span> MATCH • BLAST • REPEAT <span class="sign-star" aria-hidden="true">✦</span></div>
+          <div class="shelf-board" id="board" aria-label="Grocery match board"></div>
+          <div class="effect-layer" id="effects" aria-hidden="true"></div>
+          <div class="shelf-edge" aria-hidden="true"></div>
+        </div>
+
+        <div class="message-area">
+          <span class="message-icon" aria-hidden="true">✨</span>
+          <p id="game-message" aria-live="polite">Four makes a Line Blaster, five a Rainbow Fruit, and an L or T makes a Fruit Bomb!</p>
+        </div>
+
+        <div class="game-actions">
+          <button class="secondary-button" id="hint-button" type="button"><span aria-hidden="true">💡</span> Hint</button>
+          <button class="secondary-button restart-button" id="restart-button" type="button"><span aria-hidden="true">↻</span> New run</button>
+        </div>
+      </section>
+
+      <footer class="footer-note"><span aria-hidden="true">♡</span> Take a breath, take your time. You’ve got this!</footer>
+    </main>
+  </body>
+</html>
